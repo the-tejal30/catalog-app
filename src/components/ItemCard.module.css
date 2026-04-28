@@ -1,0 +1,163 @@
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  cursor: pointer;
+  transition:
+    transform var(--transition),
+    border-color var(--transition),
+    box-shadow var(--transition);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.card:hover,
+.card:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.5);
+  outline: none;
+}
+
+.card.Cars:hover {
+  border-color: var(--accent-cars);
+  box-shadow: 0 16px 48px
+    color-mix(in srgb, var(--accent-cars) 20%, transparent);
+}
+.card.Bikes:hover {
+  border-color: var(--accent-bikes);
+  box-shadow: 0 16px 48px
+    color-mix(in srgb, var(--accent-bikes) 20%, transparent);
+}
+.card.Phones:hover {
+  border-color: var(--accent-phones);
+  box-shadow: 0 16px 48px
+    color-mix(in srgb, var(--accent-phones) 20%, transparent);
+}
+.card.Computers:hover {
+  border-color: var(--accent-computers);
+  box-shadow: 0 16px 48px
+    color-mix(in srgb, var(--accent-computers) 20%, transparent);
+}
+
+.imageWrap {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--surface-2);
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.card:hover .image {
+  transform: scale(1.04);
+}
+
+.imageOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(10, 10, 10, 0.85) 0%,
+    rgba(10, 10, 10, 0.1) 60%,
+    transparent 100%
+  );
+}
+
+.badgeWrap {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+}
+
+.imageFallback {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface-2);
+  font-family: var(--font-display);
+  font-size: 4rem;
+  color: var(--border-bright);
+}
+
+.body {
+  padding: 1rem 1.1rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  flex: 1;
+}
+
+.name {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  letter-spacing: 0.04em;
+  line-height: 1.1;
+  color: var(--text-primary);
+}
+
+.propList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.propItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 0.75rem;
+  gap: 0.5rem;
+}
+
+.propLabel {
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+  flex-shrink: 0;
+}
+
+.propValue {
+  color: var(--text-secondary);
+  text-align: right;
+  font-weight: 500;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border);
+  margin-top: auto;
+}
+
+.propCount {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+}
+
+.cta {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  transition: color var(--transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card:hover .cta {
+  color: var(--text-primary);
+}

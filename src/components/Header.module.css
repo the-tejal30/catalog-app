@@ -1,0 +1,124 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.inner {
+  height: 72px;
+  padding: 0 2rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: opacity .25s ease;
+}
+
+.logo:hover{
+  opacity:.8;
+}
+
+.logoImg{
+  width:220px;
+  height:auto;
+  display:block;
+}
+
+
+.tagline{
+  display:flex;
+  align-items:center;
+  gap:.6rem;
+
+  font-size:.72rem;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--text-muted);
+}
+
+.dot{
+  color:var(--accent-cars);
+}
+
+
+.ticker{
+  background: var(--surface);
+  border-top:1px solid var(--border);
+
+  overflow:hidden;
+  white-space:nowrap;
+
+  display:flex;
+  position:relative;
+
+  padding:.65rem 0;
+}
+
+.track{
+  flex-shrink:0;
+  min-width:100%;
+
+  display:flex;
+  gap:1.6rem;
+
+  padding-left:2rem;
+
+  font-family:var(--font-display);
+  font-size:.82rem;
+  letter-spacing:.18em;
+
+  color:var(--text-muted);
+
+  animation:marquee 22s linear infinite;
+}
+
+.track span:nth-child(even){
+ color:var(--border-bright);
+}
+
+.ticker:hover .track{
+ animation-play-state:paused;
+}
+
+@keyframes marquee{
+ from{
+   transform:translateX(0);
+ }
+ to{
+   transform:translateX(-100%);
+ }
+}
+
+
+@media (max-width:768px){
+
+ .inner{
+   padding:0 1rem;
+   height:64px;
+ }
+
+ .logoImg{
+   width:95px;
+ }
+
+ .tagline{
+   display:none;
+ }
+
+ .track{
+   padding-left:1rem;
+   gap:1rem;
+   font-size:.72rem;
+ }
+}
