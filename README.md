@@ -37,12 +37,12 @@ App.jsx                         ← routing state (selectedItem)
 
 ### Key Features
 
-- **Dynamic attribute rendering** — All product specs from JSON render automatically
-- **Category-based theming** — Distinct colors for Cars, Bikes, Phones, Computers
-- **React Icons integration** — FontAwesome arrows, Material Design circle separators
-- **Image fallback** — Broken images display category letter instead
-- **Smooth navigation** — Category filtering with smooth scroll behavior
-- **CSS Modules** — Zero style conflicts, scoped component styles
+- **Dynamic attribute rendering** - All product specs from JSON render automatically
+- **Category-based theming** - Distinct colors for Cars, Bikes, Phones, Computers
+- **React Icons integration** - FontAwesome arrows, Material Design circle separators
+- **Image fallback** - Broken images display category letter instead
+- **Smooth navigation** - Category filtering with smooth scroll behavior
+- **CSS Modules** - Zero style conflicts, scoped component styles
 
 ---
 
